@@ -20,7 +20,7 @@ approved.
 Claude Code:
 
 ```bash
-claude plugin install margin --marketplace goldcatai/margin-plugin
+claude plugin install goldcat-margin --marketplace goldcatai/margin-plugin
 ```
 
 GitHub Copilot CLI:

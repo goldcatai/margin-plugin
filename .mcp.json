@@ -1,5 +1,5 @@
 {
   "mcpServers": {
-    "margin": { "type": "http", "url": "https://margin.goldcat.ai/api/mcp" }
+    "goldcat-margin": { "type": "http", "url": "https://margin.goldcat.ai/api/mcp" }
   }
 }

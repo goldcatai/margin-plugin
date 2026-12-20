@@ -1,12 +1,12 @@
 {
-  "name": "margin",
+  "name": "goldcatai",
   "owner": {
     "name": "Goldcat AI"
   },
   "description": "The Goldcat Margin plugin for AI assistants.",
   "plugins": [
     {
-      "name": "margin",
+      "name": "goldcat-margin",
       "source": "./",
       "description": "Work with Goldcat Margin from your assistant: bring a document in, work through its feedback, propose its next version, and review documents with your group."
     }
