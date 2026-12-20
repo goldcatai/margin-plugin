@@ -26,11 +26,12 @@ and in what you say: the PDF is **built** here, **proposed** in Margin, or **upl
    the date or other varying data into the PDF. Look at what changed in the source since the version in Margin was
    made (the version’s note may say which commit it came from), and if nothing of substance did, tell your person
    rather than proposing.
-5. **Say what changed.** Write a short account, which also becomes the proposal’s note:
+5. **Say what changed.** Write a short account, which also becomes the proposal’s note. The document’s editors see the
+   note, so name only shared threads in it, and keep what private threads say out of it. Give each thread’s name and
+   location. For a discussion, use its title if it has one, or else its opening words. The note says:
    - what changed, in a sentence or two, for the editor who decides;
-   - which threads it answers, where it clearly does, naming only shared threads, because the note is shown to the
-     document’s editors;
-   - which places that watches guard it changes, if any;
+   - which shared threads it clearly answers;
+   - which places that watches guard have changed, if any;
    - what it was built from, such as the commit, if that helps.
 6. **Check that this is meant for the group.** If your person asked only to build or to check, stop and report. If
    it is not clear that they want the group to see this version, ask.
@@ -41,7 +42,7 @@ and in what you say: the PDF is **built** here, **proposed** in Margin, or **upl
    - If the tool says that another proposal is waiting, made by another person’s assistant or by another of your
      person’s own assistants, stop and tell your person whose it is and what it changes. It waits until an editor or
      an owner uploads it or dismisses it, or the person whose assistant made it dismisses it. Do not try again.
-   - If the upload itself is refused, tell your person what it said, and stop.
+   - If the upload itself is refused, tell your person what went wrong, as far as the error explains it, and stop.
    - If your own earlier proposal is waiting, a new one replaces it. Do that only if your person wants it, because an
      editor may be looking at the earlier one.
 8. **Explain what happens next.** The version is proposed, not uploaded. Give the document’s link (`get_link`), and

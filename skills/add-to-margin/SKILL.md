@@ -52,8 +52,8 @@ its link.” Offer the extra steps below only when they help.
    Put the note where the project keeps instructions for assistants (AGENTS.md or CLAUDE.md), or in the README if it
    has neither. Leave out anything that holds only for your person: absolute paths, user names, where a tool is
    installed on this machine, or steps that only work on one operating system. If the repository is public, ask before
-   writing the Margin link into it, because the link shows that the document exists, although only members can open
-   it. Commit only if your person asks.
+   writing the Margin link into it, because the link shows that the document exists, although only the people who have
+   access to it can open it. Commit only if your person asks.
 
 8. **Offer to write what the document is about.** Margin’s AI reads a document’s About text with every question, and
    every member’s assistant keeps to it, so it should say what the document is, who it is for, and any lasting context

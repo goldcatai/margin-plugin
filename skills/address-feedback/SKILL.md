@@ -41,17 +41,20 @@ is to turn the feedback that is theirs to act on into changes in the source, and
    without waiting.
 7. **Edit the source, and build it** as the project says. Look at the built PDF where your changes are, to check that
    they came out as meant.
-8. **Account for every piece of feedback** in a table, with one row each:
-   - what was asked, by whom, with a link to its thread (`get_link`);
-   - what you did, or why you did not: changed (and where), already done, conflicts with a decision, needs your person’s
-     choice, cannot be done from what is here, or is someone else’s.
-9. **Propose the replies as one batch.** Show your person, together:
+8. **Account for every piece of feedback** in a table, with one row for each piece. Name a watch by its condition and a
+   link between places by what it links. For any other thread, use its title if it has one, or else its opening words.
+   Say where each thread is, and link its name to the thread with `get_link`. Do not include a column of ids. Each row
+   says:
+   - what was asked, and by whom;
+   - what you changed and where, or why you made no change. The work may already be done, conflict with a decision, need
+     your person’s choice, be impossible from what is here, or be someone else’s.
+9. **Propose the replies as one batch.** Use the same thread names and links as in the table. Show your person:
    - the exact reply you would post in each thread, saying briefly what changed;
    - the to-dos you would check off, which are never suggested wordings or a watch’s to-do, because Margin checks off
      those itself;
-   - any thread you suggest closing, named one by one. Never close a thread unless your person agrees to that thread,
-     and never one whose accepted wording you put in the source, because Margin closes it once a version has that
-     wording, and closing it before means that the wording will not be put in.
+   - any thread you suggest closing, named one by one. Close a thread only if your person agrees to close that thread.
+     Never close one whose accepted wording you put in the source, because Margin may close it itself once a new
+     version has that wording, and closing it before means that the wording will not be put in.
 
    Make clear what exists only here. A reply that says “fixed” is about the source, and readers in Margin see the fix
    only once a new version is uploaded. Say “Changed in the source, and it will be in the next version.” rather than
