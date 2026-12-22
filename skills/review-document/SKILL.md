@@ -66,7 +66,7 @@ commented on, or when they ask about a revision.
    thread is, and link its name to the thread with `get_link`. Say whether its concern is resolved, partly addressed or
    still open, and whether it is in the right place. Suggest what to do with it, and say where you cannot tell.
 4. **Carry out only what they approve.** Close a thread only if they agree to that thread, and leave a decision on it
-   only if they give you one.
+   only if they ask you to record one. Record a decision without closing a thread (`add_decision`) only if they ask.
 
 ## Done
 

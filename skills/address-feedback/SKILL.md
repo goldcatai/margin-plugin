@@ -61,8 +61,9 @@ is to turn the feedback that is theirs to act on into changes in the source, and
    implying it is there now.
 
 10. **After your person approves the batch**, post the replies (`comment`), check off the to-dos (`finish_todo`), and
-    close only the threads they named (`close_thread`, with no decision unless they give you one). Post nothing they
-    did not approve.
+    close only the threads they named (`close_thread`, with no decision unless they ask you to record one). A decision
+    that they ask you to record without closing a thread goes in with `add_decision`. Post nothing they did not
+    approve.
 
 ## Done
 
