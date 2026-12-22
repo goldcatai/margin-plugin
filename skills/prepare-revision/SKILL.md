@@ -39,9 +39,10 @@ and in what you say: the PDF is **built** here, **proposed** in Margin, or **upl
    upload the PDF to the URL it gives, as the tool says.
    - If the tool says that the document is at a newer version now, someone uploaded one meanwhile. Stop, tell your
      person, and start again from step 1 if they want.
-   - If the tool says that another proposal is waiting, made by another person’s assistant or by another of your
-     person’s own assistants, stop and tell your person whose it is and what it changes. It waits until an editor or
-     an owner uploads it or dismisses it, or the person whose assistant made it dismisses it. Do not try again.
+   - If the tool says that another proposal is waiting, made by someone in Margin, by another person’s assistant, or
+     by your person themself or another of their assistants, stop and tell your person whose it is and what it
+     changes. It waits until an editor or an owner uploads it or dismisses it, or until the person who made it, or
+     whose assistant made it, withdraws it. Do not try again.
    - If the upload itself is refused, tell your person what went wrong, as far as the error explains it, and stop.
    - If your own earlier proposal is waiting, a new one replaces it. Do that only if your person wants it, because an
      editor may be looking at the earlier one.

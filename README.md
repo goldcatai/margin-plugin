@@ -50,8 +50,9 @@ needs. Two things to keep in mind:
   only prepares changes and reports.
 - If you want the pass to propose each new version too, change the last sentence to
   allow `propose_version`, and add that it proposes only when its earlier proposal has been uploaded or dismissed. A
-  document holds one proposal at a time, and a proposal from any other assistant, yours included, blocks the loop's
-  until someone uploads or dismisses it. Run at most one such loop per document.
+  document holds one proposal at a time, and a proposal from anyone else, from another of your assistants, or that you
+  made yourself in Margin blocks the loop's until someone uploads, dismisses or withdraws it. Run at most one such loop
+  per document.
 
 ## License
 
