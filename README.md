@@ -1,8 +1,8 @@
 # Margin plugin
 
 This plugin connects an AI assistant to [Goldcat Margin](https://margin.goldcat.ai), where the people working on a
-document read it and talk it over, and gives the assistant four skills for the work around it. It works in Claude Code,
-the Claude apps and GitHub Copilot, which all read the same skill format.
+document read it and talk it over, and gives the assistant four skills for the work around it. It works in Claude,
+Claude Code, Codex and GitHub Copilot, which all read the same skill format.
 
 | Skill              | For                   | What it does                                                                                                                           |
 | ------------------ | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
@@ -17,19 +17,45 @@ approved.
 
 ## Installing
 
-Claude Code:
+When the assistant asks you to sign in to Margin, do so, and click Allow on the Margin page that opens.
+
+In Claude, on the web or in the desktop app, open [Plugins](https://claude.ai/customize/plugins), choose Add
+marketplace, and enter `goldcatai/margin-plugin`. Then open `goldcat-margin` in the list, and click Add or Install,
+whichever Claude shows.
+
+For Claude Code, run this command. Then type `/mcp` in Claude Code, choose the server whose name ends
+in `goldcat-margin`, and sign in.
 
 ```bash
 claude plugin install goldcat-margin --marketplace goldcatai/margin-plugin
 ```
 
-GitHub Copilot CLI:
+For Codex, run these commands. The last one signs in.
 
 ```bash
-copilot plugin install goldcatai/margin-plugin
+codex plugin marketplace add goldcatai/margin-plugin
+codex plugin add goldcat-margin@goldcatai
+codex mcp login goldcat-margin
 ```
 
-In the Claude apps, add the repository as a marketplace on the Plugins page, or upload the plugin as a .zip file.
+In the GitHub Copilot app, open Customize, add the marketplace `goldcatai/margin-plugin` in the marketplace settings,
+and install `goldcat-margin` from the Browse page.
+
+For GitHub Copilot CLI, run these commands:
+
+```bash
+copilot plugin marketplace add goldcatai/margin-plugin
+copilot plugin install goldcat-margin@goldcatai
+```
+
+For GitHub Copilot in Visual Studio Code, open this address:
+`vscode://chat-plugin/install?source=goldcatai%2Fmargin-plugin&plugin=goldcat-margin`. If the address does not open
+Visual Studio Code, run **Chat: Install Plugin from Source** from its Command Palette, and enter
+`https://github.com/goldcatai/margin-plugin`.
+
+Any other assistant that supports remote MCP servers can connect to Margin without the skills. Add the server
+`https://margin.goldcat.ai/api/mcp` to it, with the name `goldcat-margin`, the type HTTP and OAuth sign-in. Leave any
+token, header or client ID empty.
 
 ## Running it on a schedule
 
