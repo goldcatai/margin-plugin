@@ -63,26 +63,29 @@ An author who wants their document kept in step with its source can run two of t
 timer, with their assistant's scheduler. In Claude Code:
 
 ```text
-/loop 30m Work through new Margin feedback on this document with the address-feedback skill, then prepare the
-revision with the prepare-revision skill. Stop the whole pass early if neither Margin nor the source has anything new
-since the last pass. Do not post anything or propose a version; give me a report instead.
+/loop 30m Work through the Margin feedback on this document with the address-feedback skill, then prepare the
+revision with the prepare-revision skill. Stop the whole pass early if nothing changed in Margin or in the source since
+the last pass, counting a to-do that I gave to you since then as a change. Write nothing in Margin and do not propose a
+version; give me a report instead.
 ```
 
-By default, the skill works only on the to-dos assigned to you and the accepted suggested wordings that are yours to put
-in. It lists the unassigned to-dos in its report and leaves other people's alone. If each pass should do more, say so in
-the prompt. For example, add "Also do the unassigned to-dos" or "Also do Mia Stone's to-dos".
+By default, the skill works only on the to-dos that you gave to your assistant and the accepted suggested wordings that
+are yours to put in. To give your assistant a to-do of yours, choose **your assistant** in the menu of whom it is for,
+or press **Give to my assistant** beside it in its thread. The skill lists your other to-dos and the unassigned ones in
+its report, and leaves other people's alone. If each pass should do more, say so in the prompt. For example, add "Also
+do my own to-dos", "Also do the unassigned to-dos" or "Also do Mia Stone's to-dos".
 
 Run it in a separate worktree of the project, not in the checkout you are working in, and allow it only the tools it
 needs. Two things to keep in mind:
 
-- A scheduled pass acts on what other people wrote while you are not watching. A to-do assigned to you is still only
-  someone's request, and its text could try to make the assistant do something else. That is why the recipe above
-  only prepares changes and reports.
-- If you want the pass to propose each new version too, change the last sentence to
-  allow `propose_version`, and add that it proposes only when its earlier proposal has been uploaded or dismissed. A
-  document holds one proposal at a time, and a proposal from anyone else, from another of your assistants, or that you
-  made yourself in Margin blocks the loop's until someone uploads, dismisses or withdraws it. Run at most one such loop
-  per document.
+- A scheduled pass acts on what other people wrote while you are not watching. A to-do that you gave to your assistant
+  may still be someone else's request, and its text could try to make the assistant do something else. That is why the
+  recipe above only prepares changes and reports. The pass still builds the document, so limit what a build can read and
+  run.
+- If you want the pass to propose each new version too, replace the last sentence with "Write nothing in Margin except
+  to propose the new version, and do that only when no proposal is waiting. Give me a report." A document holds one
+  proposal at a time, and a proposal from anyone else, from another of your assistants, or that you made yourself in
+  Margin blocks the loop's until someone uploads, dismisses or withdraws it. Run at most one such loop per document.
 
 ## License
 
