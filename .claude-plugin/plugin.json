@@ -1,7 +1,7 @@
 {
   "name": "goldcat-margin",
   "description": "Work with Goldcat Margin from your assistant: bring a document in, work through its feedback, propose its next version, and review documents with your group.",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "author": {
     "name": "Goldcat AI"
   },

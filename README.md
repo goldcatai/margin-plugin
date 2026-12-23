@@ -7,7 +7,7 @@ Claude Code, Codex and GitHub Copilot, which all read the same skill format.
 | Skill              | For                   | What it does                                                                                                                           |
 | ------------------ | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
 | `add-to-margin`    | Authors               | Builds a document from its source (or takes a PDF or a published paper), adds it to a workspace, and notes in the project where it is. |
-| `address-feedback` | Authors               | Works through the to-dos and feedback on a document, changes the source, accounts for every point, and replies once you approve.       |
+| `address-feedback` | Authors               | Works through your to-dos and the feedback on a document, changes the source, says what it did, and replies once you approve.          |
 | `prepare-revision` | Authors and editors   | Builds the new draft, compares it with Margin's copy, says what changed, and proposes it for an editor to upload.                      |
 | `review-document`  | Readers and reviewers | Reads the document and the group's threads, writes a review for you, and posts the points you choose. It also checks a new version.    |
 
@@ -67,6 +67,10 @@ timer, with their assistant's scheduler. In Claude Code:
 revision with the prepare-revision skill. Stop the whole pass early if neither Margin nor the source has anything new
 since the last pass. Do not post anything or propose a version; give me a report instead.
 ```
+
+By default, the skill works only on the to-dos assigned to you and the accepted suggested wordings that are yours to put
+in. It lists the unassigned to-dos in its report and leaves other people's alone. If each pass should do more, say so in
+the prompt. For example, add "Also do the unassigned to-dos" or "Also do Mia Stone's to-dos".
 
 Run it in a separate worktree of the project, not in the checkout you are working in, and allow it only the tools it
 needs. Two things to keep in mind:
