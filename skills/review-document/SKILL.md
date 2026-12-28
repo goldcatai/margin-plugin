@@ -58,9 +58,11 @@ commented on, or when they ask about a revision.
      version.
    - What should happen to the thread: a reply, moving its place (`move_thread`), marking it reviewed and keeping it
      open (`keep_open`), or closing it? Marking a thread reviewed also confirms each of its places that Margin was not
-     sure of, so move a misplaced place first. An open thread with a place that Margin could not find takes nothing
-     else until that place is placed again, or removed by a person in Margin. The only exception is that a link
-     between places can be closed. A watch is never marked reviewed or closed.
+     sure of, so move a misplaced place first. An open thread with a place that has `notFoundSinceVersion`, in a
+     document outside the trash, takes nothing else until each such place is placed again, or removed by a person in
+     Margin, or the thread is deleted. The only exception is that a link between places can be closed. A place with
+     `removedInVersion` holds nothing up, because that version took its passage out as a suggested wording asked. A
+     watch is never marked reviewed or closed.
 3. **Show your person the findings as one batch**, thread by thread. Name a watch by its condition and a link between
    places by what it links. For any other thread, use its title if it has one, or else its opening words. Say where each
    thread is, and link its name to the thread with `get_link`. Say whether its concern is resolved, partly addressed or
