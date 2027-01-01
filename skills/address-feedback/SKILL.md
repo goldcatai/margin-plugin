@@ -44,9 +44,10 @@ Margin can extend it.
      when the document has no editors, or explicitly asks you to put it in. Never put in one that a later wording
      replaced, or one from a closed thread. Only one of the document’s editors or a workspace owner can accept a
      wording, in Margin. Tell your person about the wordings that wait to be accepted.
-   - **Watches.** Each is a condition that someone wants every version to keep. Keep to them in the changes that you
+   - **Watches.** Each active watch has a condition on its places. Keep to them in the changes that you
      make, and tell your person when a change touches a place that a watch guards. A watch’s to-do is never for "you",
-     and Margin marks it done itself.
+     and Margin checks it off. For a watch with `untilFixed`, report the change you made and leave verification
+     to Margin. Only a later check can confirm the fix after Margin’s AI finds a problem.
    - **Decisions**, on closed threads or recorded on their own. They say what was decided, as rules about whole
      documents. Keep to them in the changes that you make, and never act against one without asking your person. A
      decision is not a request to change the document.
@@ -82,7 +83,8 @@ Margin can extend it.
    - what you changed and where, or why you made no change. The work may already be done, conflict with a decision, need
      your person’s choice, be impossible from what is here, or be someone else’s.
 9. **Propose the replies as one batch,** unless your person wants nothing written in Margin. Use the same thread names
-   and links as in the table. Show your person:
+   and links as in the table. Use `get_link` for existing references. Describe any new passage link by the document,
+   page and passage until your person approves the reply. Show your person:
    - the exact reply you would post in each thread where you did what your person asked for, saying briefly what
      changed;
    - the to-dos you did and would check off, without other people’s, suggested wordings and watches’ to-dos;
@@ -94,8 +96,10 @@ Margin can extend it.
    only once a new version is uploaded. Say “Changed in the source, and it will be in the next version.” rather than
    implying it is there now.
 
-10. **After your person approves the batch**, post the replies (`comment`), check off the to-dos (`finish_todo`), and
-    close only the threads they named (`close_thread`, with no decision unless they ask you to record one). A decision
+10. **After your person approves the batch**, create any new passage links in the approved replies with `inline_link`.
+    Format references as the comment field describes. Keep them in the replies unless your person also asks for links
+    on the pages. Post the replies (`comment`), check off the to-dos (`finish_todo`), and close only the threads they
+    named (`close_thread`, with no decision unless they ask you to record one). A decision
     that they ask you to record without closing a thread goes in with `add_decision`. Post nothing they did not
     approve.
 
