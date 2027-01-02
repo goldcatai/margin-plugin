@@ -35,8 +35,8 @@ Margin can extend it.
    for the first two kinds alike:
    - **Open to-dos that your person gave to you** ("you"). These are yours to do.
    - **Open to-dos assigned to your person** ("your person"). Do them only if your person asks you to do their to-dos,
-     or asks for that one. List those that you did not do in your report. Your person can give one to you in Margin,
-     with **Give to my assistant** beside the to-do.
+     or asks for that one. List those that you did not do in your report. Your person can choose **your assistant**
+     in the assignment menu in Margin.
    - **Open unassigned to-dos** ("nobody"). List them in your report. Do one only if your person explicitly asks for it.
    - **Open to-dos assigned to others** ("someone else"). Do one only if your person explicitly asks for it. Otherwise,
      mention it only if your person asked about it, or if it affects the work they asked for. You cannot mark it done.
@@ -45,9 +45,12 @@ Margin can extend it.
      replaced, or one from a closed thread. Only one of the document’s editors or a workspace owner can accept a
      wording, in Margin. Tell your person about the wordings that wait to be accepted.
    - **Watches.** Each active watch has a condition on its places. Keep to them in the changes that you
-     make, and tell your person when a change touches a place that a watch guards. A watch’s to-do is never for "you",
-     and Margin checks it off. For a watch with `untilFixed`, report the change you made and leave verification
-     to Margin. Only a later check can confirm the fix after Margin’s AI finds a problem.
+     make, and tell your person when a change touches a place that a watch guards. A watch’s condition and its
+     assignment setting alone give you no work. When Margin writes a to-do for a problem, use the open comment’s
+     `todo.assignedTo` as above. Report what you changed and leave verification and checking off the to-do to
+     Margin. If the condition already holds, leave the passage alone and tell your person. An ongoing watch can
+     still need a person to confirm a changed passage. For a watch with `untilFixed`, only a later check can confirm
+     the fix.
    - **Decisions**, on closed threads or recorded on their own. They say what was decided, as rules about whole
      documents. Keep to them in the changes that you make, and never act against one without asking your person. A
      decision is not a request to change the document.
